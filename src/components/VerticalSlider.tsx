@@ -66,7 +66,7 @@ export default function VerticalSlider({
                                             src={img.src}
                                             alt={img.title || `Slide ${index}-${i}`}
                                             fill
-                                            style={{ objectFit: 'contain' }}
+                                            style={{ objectFit: 'cover' }}
                                         />
 
                                         {/* Overlay Content */}
@@ -105,5 +105,6 @@ export default function VerticalSlider({
         </Swiper>
     );
 }
+
 
 
