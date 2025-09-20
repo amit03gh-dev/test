@@ -6,6 +6,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import Image from 'next/image';
+import Text from './common/Text';
 
 type SlideData = {
   src: string;
@@ -84,15 +85,13 @@ export default function ImageSlider({
               >
                 <div className={img.textColor || 'text-white'}>
                   {img.subTitle && (
-                    <p className="text-uppercase fw-bold small mb-2">
-                      {img.subTitle}
-                    </p>
+                    <Text className="text-uppercase fw-bold small mb-2">{img.subTitle}</Text>
                   )}
                   {img.title && (
-                    <h1 className="fw-bold display-2">{img.title}</h1>
+                    <Text className="fw-bold display-2">{img.title}</Text>
                   )}
                   {img.buttonText && (
-                    <button className="btn btn-light btn-lg rounded-pill px-4 py-2 mt-3 border shadow-sm">
+                    <button className="btn btn-light btn-lg rounded-pill px-4 py-3 mt-3 border shadow-sm">
                       <i className="bi bi-hand-thumbs-up me-2 fw-bold"></i>
                       <span className="fw-semibold">{img.buttonText}</span>
                     </button>

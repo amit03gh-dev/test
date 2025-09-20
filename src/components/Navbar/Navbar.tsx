@@ -150,7 +150,7 @@ export default function Navbar() {
 
   return (
     <nav className="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
-      <div className="container py-2">
+      <div className="container py-3">
         {/* Logo */}
         <Link href="/" className="navbar-brand me-4">
           <Image
@@ -240,7 +240,7 @@ export default function Navbar() {
               >
                 Partners
               </a>
-              <ul className="dropdown-menu" aria-labelledby="partnersDropdown">
+              <ul className="dropdown-menu p-0" aria-labelledby="partnersDropdown">
                 <li>
                   <Link href="https://vaspinfotech.com/" className="dropdown-item" target="_blank" rel="noopener noreferrer">
                     <i className="fas fa-building me-2"></i>
@@ -269,7 +269,7 @@ export default function Navbar() {
               >
                 Products
               </a>
-              <ul className="dropdown-menu" aria-labelledby="productsDropdown">
+              <ul className="dropdown-menu p-0" aria-labelledby="productsDropdown">
                 <li>
                   <Link href="/products/2g-gps" className="dropdown-item">
                     <i className="fas fa-location-arrow me-2"></i>
