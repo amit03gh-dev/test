@@ -1,0 +1,118 @@
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  /* background: var(--background); */
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  /* background-color: #f4f7fc; */
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--bs-primary) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+
+
+/* Navbar dropdown */
+@media (min-width: 992px) {
+  /* Hide default until hovered */
+  .nav-item.dropdown > .dropdown-menu {
+    display: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(6px);
+    transition: opacity .18s ease, transform .18s ease, visibility .18s;
+    z-index: 2000; /* make sure it sits above other things */
+  }
+
+  /* Show when hovering the list item (toggle + menu) */
+  .nav-item.dropdown:hover > .dropdown-menu,
+  .nav-item.dropdown:focus-within > .dropdown-menu {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    margin-top: 0; /* remove gap */
+  }
+
+  /* Optional: highlight the parent nav-link on hover */
+  .nav-item.dropdown:hover > .nav-link {
+    color: #0066ff;
+  }
+}
+
+/* Dropdown items — layout + hover color */
+.dropdown-menu .dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  padding: 15px 20px;
+  transition: background-color .25s ease, color .25s ease;
+  color: #212529; /* default bootstrap body color */
+}
+
+/* Blue hover (text + icon) */
+.dropdown-menu .dropdown-item:hover,
+.dropdown-menu .dropdown-item:focus {
+  background-color: #0066ff;
+  color: #fff !important;
+}
+
+/* Make Font Awesome icons white on hover */
+.dropdown-menu .dropdown-item:hover i,
+.dropdown-menu .dropdown-item:focus i {
+  color: #fff !important;
+}
+
+
+/* Navbar link hover effect */
+.nav-link {
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important; /* Bootstrap primary color */
+}
+
+
+
+
+
+
